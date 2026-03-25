@@ -1,0 +1,186 @@
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ .topbar {
+     background: #d81e1e;
+     color: white;
+     font-size: 14px;
+     padding: 8px 0;
+ }
+
+ .topbar a {
+     color: white;
+     text-decoration: none;
+     margin-right: 15px;
+ }
+
+ .social-icons i {
+     margin-left: 12px;
+     cursor: pointer;
+ }
+
+ @media (max-width:768px) {
+     .top-left {
+         text-align: center;
+         margin-bottom: 5px;
+     }
+
+     .top-right {
+         text-align: center;
+     }
+ }
+
+
+ .Ranked_1 {
+     height: 5vh;
+     width: 20%;
+     background: none;
+ }
+
+
+
+ .hero {
+     background: linear-gradient(#1e3a8a),
+         url('imgi_72_photo-1522071820081-009f0129c71c.jpg');
+     background-size: cover;
+     background-position: center;
+     color: white;
+
+     padding: 80px 0;
+ }
+
+ .hero h1 {
+     font-size: 48px;
+     font-weight: bold;
+ }
+
+ .hero h1 span {
+     color: #8ab4ff;
+ }
+
+ .hero p {
+     margin-top: 20px;
+     font-size: 16px;
+     color: #ddd;
+ }
+
+ .btn-custom {
+     border-radius: 30px;
+     padding: 10px 20px;
+ }
+
+ .image-box img {
+     width: 100%;
+     border-radius: 15px;
+ }
+
+ .card-box {
+     background: white;
+     color: black;
+     border-radius: 10px;
+     padding: 15px 20px;
+     position: absolute;
+     bottom: -20px;
+     left: 20px;
+     display: flex;
+     align-items: center;
+     gap: 10px;
+ }
+
+ .card-box i {
+     font-size: 25px;
+     color: blue;
+ }
+
+ /* Responsive */
+ @media (max-width: 768px) {
+     .hero {
+         text-align: center;
+     }
+
+     .hero h1 {
+         font-size: 30px;
+     }
+
+     .card-box {
+         position: static;
+         margin-top: 10px;
+         justify-content: center;
+     }
+ }
+
+
+
+ .circle {
+     width: 80px;
+     height: 80px;
+     border-radius: 50%;
+     /* Subtle shadow for depth */
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+     /* Animation effect inspired by search results [1, 6, 7] */
+     animation: pulse 2s infinite ease-in-out;
+ }
+
+ /* Define colors */
+ .blue {
+     background-color: #dbeafe;
+ }
+
+ .green {
+     background-color: #dcfce7;
+ }
+
+ .purple {
+     background-color: #dbeafe;
+ }
+
+ .orange {
+     background-color: #dcfce7;
+ }
+
+ .divider {
+     height: 3px;
+     opacity: 1;
+     /* Make sure the line is visible */
+     border: none;
+     width: 50%;
+     margin: 1rem auto;
+     /* Center the line */
+ }
+
+ .divider.blue {
+     background-color: #007bff;
+ }
+
+ .divider.green {
+     background-color: #198754;
+ }
+
+ .divider.purple {
+     background-color: #6f42c1;
+ }
+
+ .divider.orange {
+     background-color: #fd7e14;
+ }
+
+ /* Keyframes for the pulse animation */
+ @keyframes pulse {
+     0% {
+         transform: scale(1);
+         opacity: 1;
+     }
+
+     50% {
+         transform: scale(0.95);
+         opacity: 0.8;
+     }
+
+     100% {
+         transform: scale(1);
+         opacity: 1;
+     }
+ }
